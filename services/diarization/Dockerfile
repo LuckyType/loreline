@@ -1,5 +1,5 @@
 # Reference diarization service: sherpa-onnx offline speaker diarization.
-FROM python:3.12-slim
+FROM python:3.13-slim
 
 WORKDIR /app
 
